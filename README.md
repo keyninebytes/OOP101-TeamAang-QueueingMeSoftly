@@ -49,7 +49,7 @@ Pure Java 17 backend (`com.sun.net.httpserver`, no frameworks, no libraries) and
 ![Records & Logs](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/sample%20screensots/Screenshot%202026-11-28%20212737.png)
 
 ### Settings
-![Settings](docs/screenshots/07-settings.png)
+![Settings](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/sample%20screensots/Screenshot%202026-11-28%20212758.png)
 
 ## Run it
 
