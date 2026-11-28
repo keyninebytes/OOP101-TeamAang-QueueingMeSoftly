@@ -40,7 +40,7 @@ Pure Java 17 backend (`com.sun.net.httpserver`, no frameworks, no libraries) and
 ![Drivers](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/sample%20screensots/Screenshot%202026-11-28%20212639.png)
 
 ### Fare & Destination
-![Fare & Destination](docs/screenshots/04-fare-and-destination.png)
+![Fare & Destination](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/sample%20screensots/Screenshot%202026-11-28%20212711.png)
 
 ### Trip Summary
 ![Trip Summary](docs/screenshots/05-trip-summary.png)
