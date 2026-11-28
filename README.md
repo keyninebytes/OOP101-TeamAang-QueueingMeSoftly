@@ -121,7 +121,7 @@ Net Profit is always `Gross Earnings − Total Expenses` (`Driver.getNetProfit()
 
 ## UML Class Diagram
 
-![Dashboard](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/sample%20screensots/Screenshot%202026-11-28%20212553.png)
+![Dashboard](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/docs/uml-class-diagram.png)
 
 
 **Reading it:** `<|--` is inheritance, `<|..` is implementing an interface, `*--` is composition (owns), `o--` is aggregation (holds), `-->` is an association and `..>` is a dependency (creates or uses). `DuplicateEntryException` and `CapacityExceededException` return 409, `InvalidInputException` 400 and `NotFoundException` 404.
