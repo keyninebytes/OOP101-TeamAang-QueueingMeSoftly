@@ -121,7 +121,7 @@ Net Profit is always `Gross Earnings − Total Expenses` (`Driver.getNetProfit()
 
 ## UML Class Diagram
 
-Generated from the Java source in `src/com/toda`. GitHub renders the Mermaid block below; a static copy is in [`docs/uml-class-diagram.svg`](docs/uml-class-diagram.svg) and [`docs/uml-class-diagram.png`](docs/uml-class-diagram.png), and the source is [`docs/uml-class-diagram.mmd`](docs/uml-class-diagram.mmd).
+Generated from the Java source in `src/com/toda`. GitHub renders the Mermaid block below; a static copy is in [`docs/uml-class-diagram.svg`](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/docs/uml-class-diagram.png) and [`docs/uml-class-diagram.png`](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/docs/uml-class-diagram.png), and the source is [`docs/uml-class-diagram.mmd`](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/docs/uml-class-diagram.png).
 
 ```mermaid
 %% UML class diagram for Queueing Me Softly, generated from src/com/toda
