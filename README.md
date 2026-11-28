@@ -34,7 +34,7 @@ Pure Java 17 backend (`com.sun.net.httpserver`, no frameworks, no libraries) and
 ![Dashboard](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/sample%20screensots/Screenshot%202026-11-28%20212553.png)
 
 ### Queue
-![Queue](docs/screenshots/02-queue.png)
+![Queue](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/sample%20screensots/Screenshot%202026-11-28%20212626.png)
 
 ### Drivers
 ![Drivers](docs/screenshots/03-drivers.png)
