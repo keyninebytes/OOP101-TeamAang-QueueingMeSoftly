@@ -143,6 +143,6 @@ Everything runs locally. No cloud, GPS or online payments.
 
 | Name | Role | Contribution | Email |
 |---|---|---|---|
-| **Keenan Sebastian Rustia** | Frontend and some backend | Designed and built the Apple-inspired web interface (dashboard, queue, drivers, fares, trip summary, records and settings screens, responsive sidebar and bottom navigation, theming) and helped wire it to the Java REST endpoints. | keenansebastian24@gmail.com |
+| **Keenan Sebastian Rustia** | Frontend and backend | Designed and built the Apple-inspired web interface (dashboard, queue, drivers, fares, trip summary, records and settings screens, responsive sidebar and bottom navigation, theming) and helped wire it to the Java REST endpoints. | keenansebastian24@gmail.com |
 | **Zedrick De Torres** | Backend | Built the pure Java core: the `Person`/`Driver`/`Passenger` and `Trip` hierarchies, the custom `DoublyLinkedList`/`CustomQueue`, the `TerminalDispatcher` business rules, CSV/TXT persistence and the HTTP router. | zdtorres15@gmail.com |
 | **Russel Santos** | Testing and backend | Wrote and ran the `SelfTest` checks covering fares, discounts, queue order, capacity and exceptions, and worked on backend validation, custom exceptions and error handling. | russelsantos371@gmail.com |
