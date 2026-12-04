@@ -51,6 +51,9 @@ Pure Java 17 backend (`com.sun.net.httpserver`, no frameworks, no libraries) and
 ### Settings
 ![Settings](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/sample%20screensots/Screenshot%202026-11-28%20224544.png)
 
+### Mobile View
+![Settings](https://github.com/keyninebytes/OOP101-TeamAang-QueueingMeSoftly/blob/main/sample%20screensots/Screenshot%202026-11-28%20224544.png)
+
 ## Run it
 
 You need **JDK 17 or newer** (`javac -version` should print 17+). Nothing else.
