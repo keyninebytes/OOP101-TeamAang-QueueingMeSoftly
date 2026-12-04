@@ -146,3 +146,13 @@ Everything runs locally. No cloud, GPS or online payments.
 | **Keenan Sebastian Rustia** | Frontend and backend | Designed and built the Apple-inspired web interface (dashboard, queue, drivers, fares, trip summary, records and settings screens, responsive sidebar and bottom navigation, theming) and helped wire it to the Java REST endpoints. | keenansebastian24@gmail.com |
 | **Zedrick De Torres** | Backend | Built the pure Java core: the `Person`/`Driver`/`Passenger` and `Trip` hierarchies, the custom `DoublyLinkedList`/`CustomQueue`, the `TerminalDispatcher` business rules, CSV/TXT persistence and the HTTP router. | zdtorres15@gmail.com |
 | **Russel Santos** | Testing and backend | Wrote and ran the `SelfTest` checks covering fares, discounts, queue order, capacity and exceptions, and worked on backend validation, custom exceptions and error handling. | russelsantos371@gmail.com |
+
+
+## 💐 Acknowledgements
+
+Team-Aang would like to express its sincere gratitude and appreciation to the following individuals, institution, and tools for their guidance, support, and contributions to the development of **Queueing Me Softly**:
+
+- **Ma'am Fatima Marie Agdon** – For guidance, encouragement, and valuable instruction throughout the development of the project.
+- **Batangas State University – The National Engineering University, Alangilan Campus** – For providing the academic knowledge and learning opportunities that supported the development of the application.
+- **Claude (Anthropic)** – For assisting Team-Aang in designing and refining the web interface and branding, writing and reviewing the Java and JavaScript code, and drafting the documentation.
+- **Future Users** – To the drivers, dispatchers, and terminal operators who may use Queueing Me Softly in the future, we appreciate your interest and hope the system provides a more organized and convenient way to manage tricycle queues and trips.
